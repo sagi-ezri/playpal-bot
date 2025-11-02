@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Weekend Ideas with Kids</title>
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="description" content="Ideas for weekend or afternoon with kids based on weather and nearby places." />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Weekend Ideas with Kids</h1>
+        <p class="muted" id="cityLabel"></p>
+      </header>
+
+      <section class="controls">
+        <button id="refreshBtn">Refresh Ideas</button>
+        <select id="preference">
+          <option value="">Any preference</option>
+          <option value="outdoor">Outdoor</option>
+          <option value="indoor">Indoor</option>
+        </select>
+        <button id="shareBtn">Copy Shareable Link</button>
+      </section>
+
+      <section class="cards" id="ideas"></section>
+
+      <footer class="footer">
+        <p class="muted">Tip: Add this page link to a weekly Google Calendar event and invite family.</p>
+      </footer>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="app.js" type="module"></script>
+  </body>
+  </html>
+
